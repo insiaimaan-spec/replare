@@ -3,15 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Reflare — $50K Referral Games | Top 100 share $10K</title>
-  <meta name="description" content="Invite friends to the Attention Games. $50,000 total rewards – $10,000 prize pool for top 100 referrers. Submit EVM address + join early access.">
+  <title>Reflare — $50K Referral Games | Top 100 Share $10K | EVM Wallet</title>
+  <meta name="description" content="Invite friends, earn rewards. $50,000 total prize pool – $10,000 for top 100 referrers. Submit your EVM wallet and join the waitlist.">
   <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
   <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
     body {
       font-family: 'Inter', sans-serif;
       background: radial-gradient(circle at 20% 30%, #0A0A0F, #030305);
@@ -21,315 +17,236 @@
     }
     .grid-bg {
       position: fixed;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
       background-image: linear-gradient(rgba(0, 255, 255, 0.02) 1px, transparent 1px),
                         linear-gradient(90deg, rgba(0, 255, 255, 0.02) 1px, transparent 1px);
       background-size: 60px 60px;
-      pointer-events: none;
-      z-index: 0;
+      pointer-events: none; z-index: 0;
     }
     .glow-orb {
       position: fixed;
-      width: 70vw;
-      height: 70vw;
+      width: 70vw; height: 70vw;
       background: radial-gradient(circle, rgba(0, 230, 200, 0.12) 0%, rgba(0, 0, 0, 0) 70%);
-      border-radius: 50%;
-      top: -30vh;
-      right: -20vw;
-      filter: blur(80px);
-      pointer-events: none;
-      z-index: 0;
+      top: -30vh; right: -20vw;
+      filter: blur(80px); pointer-events: none; z-index: 0;
     }
     .glow-orb-2 {
       position: fixed;
-      width: 60vw;
-      height: 60vw;
+      width: 60vw; height: 60vw;
       background: radial-gradient(circle, rgba(210, 0, 255, 0.08) 0%, rgba(0, 0, 0, 0) 70%);
-      bottom: -30vh;
-      left: -20vw;
-      filter: blur(100px);
-      pointer-events: none;
+      bottom: -30vh; left: -20vw;
+      filter: blur(100px); pointer-events: none;
     }
     .container {
-      position: relative;
-      z-index: 10;
-      max-width: 1280px;
-      margin: 0 auto;
-      padding: 2rem 1.5rem 4rem;
+      position: relative; z-index: 10;
+      max-width: 1280px; margin: 0 auto;
+      padding: 1.5rem 1.5rem 3rem;
       min-height: 100vh;
       backdrop-filter: blur(2px);
     }
     .brand {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      margin-bottom: 3rem;
+      display: flex; justify-content: space-between;
+      align-items: center; flex-wrap: wrap;
+      margin-bottom: 1.5rem;
     }
     .logo {
-      font-size: 1.9rem;
-      font-weight: 800;
+      font-size: 1.8rem; font-weight: 800;
       background: linear-gradient(135deg, #FFFFFF, #ffd966);
-      -webkit-background-clip: text;
-      background-clip: text;
+      -webkit-background-clip: text; background-clip: text;
       color: transparent;
-      text-shadow: 0 0 12px rgba(255, 200, 80, 0.3);
     }
     .badge {
       background: rgba(255, 255, 255, 0.05);
       backdrop-filter: blur(8px);
-      padding: 0.5rem 1rem;
-      border-radius: 100px;
-      font-size: 0.85rem;
+      padding: 0.4rem 1rem; border-radius: 100px;
+      font-size: 0.8rem; font-weight: 500;
       border: 1px solid rgba(255, 200, 100, 0.4);
       color: #ffe2a4;
     }
-    .hero {
-      text-align: center;
-      max-width: 860px;
-      margin: 0 auto 1.5rem;
-    }
+    .hero { text-align: center; max-width: 800px; margin: 0 auto 1rem; }
     .attention-badge {
       display: inline-block;
       background: rgba(255, 180, 40, 0.12);
       border: 1px solid rgba(255, 180, 40, 0.6);
-      border-radius: 40px;
-      padding: 0.4rem 1.2rem;
-      font-size: 0.85rem;
-      font-weight: 600;
-      margin-bottom: 1.5rem;
-      color: #ffcd7e;
+      border-radius: 40px; padding: 0.3rem 1rem;
+      font-size: 0.75rem; font-weight: 600;
+      margin-bottom: 1rem; color: #ffcd7e;
     }
     h1 {
-      font-size: 3.2rem;
-      font-weight: 800;
-      line-height: 1.2;
-      margin-bottom: 1rem;
+      font-size: 2.5rem; font-weight: 800; line-height: 1.2;
+      margin-bottom: 0.5rem;
       background: linear-gradient(135deg, #FFFFFF 30%, #ffdd99 80%);
-      -webkit-background-clip: text;
-      background-clip: text;
+      -webkit-background-clip: text; background-clip: text;
       color: transparent;
     }
     .prize-stats {
-      display: flex;
-      justify-content: center;
-      gap: 2rem;
-      flex-wrap: wrap;
-      margin: 1rem 0;
+      display: flex; justify-content: center;
+      gap: 1.2rem; flex-wrap: wrap; margin: 0.5rem 0;
     }
     .prize-card {
-      background: rgba(0,0,0,0.4);
-      backdrop-filter: blur(4px);
-      padding: 0.7rem 1.4rem;
-      border-radius: 60px;
+      background: rgba(0,0,0,0.4); backdrop-filter: blur(4px);
+      padding: 0.4rem 1rem; border-radius: 40px;
       border: 1px solid rgba(255,215,0,0.3);
-      font-weight: 700;
+      font-weight: 600; font-size: 0.85rem;
     }
-    .prize-card span {
-      color: #ffd966;
-      font-size: 1.3rem;
-    }
+    .prize-card span { color: #ffd966; font-size: 1rem; }
     .countdown-wrapper {
-      background: rgba(8, 12, 25, 0.6);
+      background: rgba(8, 12, 25, 0.5);
       backdrop-filter: blur(12px);
-      border-radius: 48px;
-      padding: 1.5rem 1rem;
-      margin: 2rem auto 2rem;
-      max-width: 650px;
-      border: 1px solid rgba(78, 255, 240, 0.25);
+      border-radius: 40px;
+      padding: 0.8rem 0.5rem;
+      margin: 1rem auto 1.2rem;
+      max-width: 550px;
+      border: 1px solid rgba(78, 255, 240, 0.2);
     }
     .timer-grid {
       display: flex;
       justify-content: center;
       flex-wrap: wrap;
-      gap: 1.5rem;
+      gap: 1rem;
       text-align: center;
     }
-    .time-block {
-      min-width: 75px;
-    }
+    .time-block { min-width: 60px; }
     .time-number {
-      font-size: 3rem;
+      font-size: 2rem;
       font-weight: 800;
       background: linear-gradient(135deg, #E0E8FF, #A0F0EA);
-      -webkit-background-clip: text;
-      background-clip: text;
+      -webkit-background-clip: text; background-clip: text;
       color: transparent;
       line-height: 1;
     }
     .time-label {
-      font-size: 0.85rem;
+      font-size: 0.7rem;
       text-transform: uppercase;
       font-weight: 600;
-      letter-spacing: 2px;
+      letter-spacing: 1px;
       color: #95a5c9;
     }
     .card {
-      background: rgba(12, 15, 30, 0.75);
+      background: rgba(12, 15, 30, 0.8);
       backdrop-filter: blur(16px);
-      border-radius: 2rem;
-      padding: 2rem;
-      max-width: 650px;
-      margin: 1.5rem auto 0;
+      border-radius: 1.8rem;
+      padding: 1.5rem;
+      max-width: 580px;
+      margin: 0 auto 1rem;
       border: 1px solid rgba(78, 255, 240, 0.2);
     }
-    .input-group {
-      display: flex;
-      flex-direction: column;
-      gap: 1rem;
-      margin-bottom: 1.2rem;
-    }
+    .input-group { display: flex; flex-direction: column; gap: 0.8rem; margin-bottom: 1rem; }
     .input-field {
       background: rgba(0, 0, 0, 0.5);
       border: 1.5px solid rgba(78, 255, 240, 0.4);
-      padding: 0.9rem 1.2rem;
+      padding: 0.8rem 1rem;
       border-radius: 60px;
-      font-size: 0.95rem;
+      font-size: 0.9rem;
       color: white;
       outline: none;
-      transition: all 0.2s;
       font-family: 'Inter', monospace;
     }
     .input-field:focus {
       border-color: #ffd966;
-      box-shadow: 0 0 10px rgba(255, 220, 100, 0.3);
+      box-shadow: 0 0 8px rgba(255, 220, 100, 0.3);
     }
-    .input-field::placeholder {
-      color: #a0a5c0;
-    }
-    .flex-row {
-      display: flex;
-      gap: 0.8rem;
-      flex-wrap: wrap;
-    }
-    .flex-row .input-field {
-      flex: 1;
-    }
+    .flex-row { display: flex; gap: 0.7rem; flex-wrap: wrap; }
+    .flex-row .input-field { flex: 1; }
     .btn-primary {
       background: linear-gradient(105deg, #ffc857, #e6a017);
-      border: none;
-      padding: 1rem;
+      border: none; padding: 0.8rem;
       border-radius: 60px;
-      font-weight: 800;
-      font-size: 1rem;
+      font-weight: 800; font-size: 0.95rem;
       color: #0a0a10;
       cursor: pointer;
       transition: all 0.2s;
-      font-family: inherit;
     }
     .btn-primary:hover {
       transform: scale(1.01);
       background: linear-gradient(105deg, #ffd470, #ffb82e);
-      box-shadow: 0 4px 14px rgba(255, 200, 0, 0.4);
+      box-shadow: 0 4px 12px rgba(255, 200, 0, 0.4);
     }
     .btn-secondary {
       background: rgba(20, 25, 45, 0.8);
       border: 1px solid #5a6aa8;
-      padding: 0.9rem;
+      padding: 0.75rem;
       border-radius: 60px;
       font-weight: 600;
-      font-size: 0.9rem;
+      font-size: 0.85rem;
       color: #f0f3ff;
       cursor: pointer;
-      transition: all 0.2s;
-      display: inline-flex;
+      display: flex;
       align-items: center;
       justify-content: center;
-      gap: 8px;
+      gap: 6px;
       width: 100%;
     }
     .divider {
-      display: flex;
-      align-items: center;
-      gap: 1rem;
-      margin: 1rem 0;
-      color: #6E7AA6;
+      display: flex; align-items: center; gap: 0.8rem;
+      margin: 0.8rem 0; color: #6E7AA6;
     }
-    .divider-line {
-      flex: 1;
-      height: 1px;
-      background: rgba(78, 255, 240, 0.2);
-    }
+    .divider-line { flex: 1; height: 1px; background: rgba(78, 255, 240, 0.2); }
     .ref-link-area {
       background: rgba(0,0,0,0.4);
       border-radius: 60px;
-      padding: 0.8rem 1rem;
-      margin-top: 1rem;
+      padding: 0.6rem 1rem;
+      margin-top: 0.8rem;
       display: flex;
       justify-content: space-between;
       align-items: center;
       gap: 0.5rem;
       flex-wrap: wrap;
     }
-    .ref-link-area span {
-      font-size: 0.8rem;
-      word-break: break-all;
-      color: #b9c3ff;
-    }
+    .ref-link-area span { font-size: 0.75rem; word-break: break-all; color: #b9c3ff; }
     .copy-btn {
-      background: #2a334e;
-      border: none;
-      padding: 0.4rem 1rem;
+      background: #2a334e; border: none;
+      padding: 0.3rem 0.8rem;
       border-radius: 40px;
       color: white;
       cursor: pointer;
-      font-size: 0.75rem;
+      font-size: 0.7rem;
     }
     .leaderboard {
-      margin-top: 2rem;
+      margin-top: 1rem;
       background: rgba(0,0,0,0.3);
-      border-radius: 1.5rem;
-      padding: 1.2rem;
+      border-radius: 1.2rem;
+      padding: 1rem;
     }
     .leaderboard h3 {
-      font-size: 1.2rem;
-      margin-bottom: 1rem;
+      font-size: 1rem;
+      margin-bottom: 0.8rem;
       color: #ffdfa5;
     }
-    .leaderboard ol {
-      padding-left: 1.5rem;
-      color: #cdd6ff;
-    }
-    .leaderboard li {
-      margin-bottom: 0.3rem;
-    }
+    .leaderboard ol { padding-left: 1.2rem; color: #cdd6ff; font-size: 0.85rem; }
+    .leaderboard li { margin-bottom: 0.2rem; }
     .message {
-      margin-top: 1rem;
-      padding: 0.7rem;
+      margin-top: 0.8rem;
+      padding: 0.6rem;
       border-radius: 60px;
       text-align: center;
       font-weight: 500;
-      font-size: 0.85rem;
+      font-size: 0.8rem;
     }
     .success { background: rgba(0,200,100,0.2); color: #aaffcc; }
     .error { background: rgba(255,80,80,0.2); color: #ffb3b3; }
     .terms {
-      font-size: 0.7rem;
+      font-size: 0.65rem;
       text-align: center;
-      margin-top: 1.5rem;
+      margin-top: 1rem;
       color: #97a0bb;
     }
-    footer {
-      text-align: center;
-      margin-top: 3rem;
-      font-size: 0.7rem;
-      opacity: 0.6;
-    }
+    footer { text-align: center; margin-top: 2rem; font-size: 0.65rem; opacity: 0.6; }
     @media (max-width: 640px) {
-      h1 { font-size: 2.2rem; }
-      .time-number { font-size: 2rem; }
-      .timer-grid { gap: 0.8rem; }
+      h1 { font-size: 1.8rem; }
+      .time-number { font-size: 1.6rem; }
+      .timer-grid { gap: 0.6rem; }
+      .card { padding: 1.2rem; }
     }
     .x-icon {
-      width: 18px;
-      height: 18px;
+      width: 16px; height: 16px;
       background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>') no-repeat center;
-      background-size: contain;
-      display: inline-block;
+      background-size: contain; display: inline-block;
     }
+    /* ensure form is visible without scroll */
+    html, body { height: auto; }
+    .container { display: flex; flex-direction: column; justify-content: flex-start; }
   </style>
 </head>
 <body>
@@ -339,7 +256,7 @@
 <div class="container">
   <div class="brand">
     <div class="logo">⚡ REFLARE</div>
-    <div class="badge">Referral Games · Early Access</div>
+    <div class="badge">Referral Games · EVM Ready</div>
   </div>
 
   <div class="hero">
@@ -352,4 +269,267 @@
     </div>
   </div>
 
-  <!-- Countdown timer (15 days from now for excitement) -->
+  <div class="countdown-wrapper">
+    <div class="timer-grid" id="timerGrid">
+      <div class="time-block"><div class="time-number" id="days">00</div><div class="time-label">DAYS</div></div>
+      <div class="time-block"><div class="time-number" id="hours">00</div><div class="time-label">HOURS</div></div>
+      <div class="time-block"><div class="time-number" id="minutes">00</div><div class="time-label">MINUTES</div></div>
+      <div class="time-block"><div class="time-number" id="seconds">00</div><div class="time-label">SECONDS</div></div>
+    </div>
+  </div>
+
+  <!-- Submission card (always visible, no scroll needed) -->
+  <div class="card" id="joinCard">
+    <div class="input-group">
+      <input type="email" id="emailInput" class="input-field" placeholder="Email address *" autocomplete="email">
+      <div class="flex-row">
+        <input type="text" id="xHandleInput" class="input-field" placeholder="X (Twitter) handle (optional)">
+        <input type="text" id="evmAddressInput" class="input-field" placeholder="EVM wallet address (0x...)" autocomplete="off">
+      </div>
+      <button id="joinBtn" class="btn-primary">✨ Join early access & start referring</button>
+    </div>
+
+    <div class="divider"><div class="divider-line"></div><span>or</span><div class="divider-line"></div></div>
+    <button id="connectXBtn" class="btn-secondary"><span class="x-icon"></span> Connect with X (auto-fill)</button>
+
+    <div id="statusMessage" class="message" style="display: none;"></div>
+    <div class="terms">
+      By joining, you agree to our <a href="#" id="termsLink">Terms and Conditions</a> and confirm EVM address for future rewards.
+    </div>
+  </div>
+
+  <!-- Referral section (appears after join) -->
+  <div id="referralSection" style="display: none;">
+    <div class="card" style="margin-top: 0rem; padding: 1.2rem;">
+      <h3 style="margin-bottom: 0.5rem; font-size: 1.1rem;">✨ Your unique referral link</h3>
+      <div class="ref-link-area" id="refLinkArea">
+        <span id="refLinkSpan">https://reflare.io/join?ref=...</span>
+        <button id="copyRefBtn" class="copy-btn">Copy link</button>
+      </div>
+      <p style="font-size: 0.7rem; margin-top: 0.5rem; color: #b9c3ff;">Share this link – each friend who joins boosts your rank! Top 100 share $10,000.</p>
+    </div>
+
+    <div class="leaderboard" id="leaderboardContainer">
+      <h3>🏆 Top referrers (demo leaderboard)</h3>
+      <ol id="leaderboardList">
+        <li>you — 0 referrals</li>
+      </ol>
+      <p style="font-size: 0.65rem; margin-top: 0.5rem;">*Based on mock data. Real leaderboard updates after backend integration.</p>
+    </div>
+  </div>
+
+  <footer>© 2025 Reflare — The Attention Games. Rewards distributed via EVM after verification.</footer>
+</div>
+
+<script>
+  (function() {
+    // ----------------------------- COUNTDOWN (10 days from now) -----------------
+    const targetDate = new Date();
+    targetDate.setDate(targetDate.getDate() + 10);
+    targetDate.setHours(15, 0, 0, 0);
+    function updateCountdown() {
+      const now = new Date();
+      const diff = targetDate - now;
+      if (diff <= 0) {
+        document.getElementById('days').innerText = '00';
+        document.getElementById('hours').innerText = '00';
+        document.getElementById('minutes').innerText = '00';
+        document.getElementById('seconds').innerText = '00';
+        return;
+      }
+      const totalSec = Math.floor(diff / 1000);
+      const days = Math.floor(totalSec / 86400);
+      const hours = Math.floor((totalSec % 86400) / 3600);
+      const mins = Math.floor((totalSec % 3600) / 60);
+      const secs = totalSec % 60;
+      document.getElementById('days').innerText = days.toString().padStart(2, '0');
+      document.getElementById('hours').innerText = hours.toString().padStart(2, '0');
+      document.getElementById('minutes').innerText = mins.toString().padStart(2, '0');
+      document.getElementById('seconds').innerText = secs.toString().padStart(2, '0');
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    // ---------- Referral + Waitlist Storage (localStorage demo) ----------
+    let currentUser = null;
+
+    function generateReferralCode() {
+      return 'REF' + Math.random().toString(36).substring(2, 10).toUpperCase();
+    }
+
+    function loadUsers() {
+      const raw = localStorage.getItem('reflare_users');
+      return raw ? JSON.parse(raw) : [];
+    }
+
+    function saveUsers(users) {
+      localStorage.setItem('reflare_users', JSON.stringify(users));
+    }
+
+    function updateLeaderboard() {
+      const users = loadUsers();
+      const sorted = [...users].sort((a,b) => (b.referralsCount || 0) - (a.referralsCount || 0));
+      const topList = sorted.slice(0, 10);
+      const listEl = document.getElementById('leaderboardList');
+      if (listEl) {
+        listEl.innerHTML = '';
+        topList.forEach((u, idx) => {
+          const li = document.createElement('li');
+          li.textContent = `${idx+1}. ${u.email.split('@')[0]} — ${u.referralsCount || 0} referrals`;
+          listEl.appendChild(li);
+        });
+        if (topList.length === 0) listEl.innerHTML = '<li>No referrers yet — be the first!</li>';
+      }
+    }
+
+    function processReferralParam() {
+      const urlParams = new URLSearchParams(window.location.search);
+      const refCode = urlParams.get('ref');
+      if (!refCode) return null;
+      sessionStorage.setItem('pending_ref', refCode);
+      return refCode;
+    }
+
+    function registerUser(email, xHandle, evmAddress, refCodeFromInvite = null) {
+      if (!email || !/^[^\s@]+@([^\s@.,]+\.)+[^\s@]{2,}$/.test(email)) {
+        showMessage('Please enter a valid email address.', true);
+        return false;
+      }
+      if (evmAddress && !/^0x[a-fA-F0-9]{40}$/.test(evmAddress)) {
+        showMessage('Invalid EVM wallet address. Please enter a valid 0x... address (optional but recommended).', true);
+        return false;
+      }
+      const users = loadUsers();
+      if (users.find(u => u.email === email)) {
+        showMessage('This email is already on the waitlist!', false);
+        const existing = users.find(u => u.email === email);
+        currentUser = existing;
+        showReferralUI();
+        return true;
+      }
+      let referrer = null;
+      let refSource = sessionStorage.getItem('pending_ref') || refCodeFromInvite;
+      if (refSource) {
+        referrer = users.find(u => u.referralCode === refSource);
+        if (referrer) {
+          referrer.referralsCount = (referrer.referralsCount || 0) + 1;
+        }
+      }
+
+      const newReferralCode = generateReferralCode();
+      const newUser = {
+        id: Date.now(),
+        email,
+        xHandle: xHandle || null,
+        evmAddress: evmAddress || null,
+        referralCode: newReferralCode,
+        referralsCount: 0,
+        joinedAt: new Date().toISOString(),
+        referredBy: referrer ? referrer.email : null
+      };
+      users.push(newUser);
+      if (referrer) {
+        const idx = users.findIndex(u => u.id === referrer.id);
+        if (idx !== -1) users[idx] = referrer;
+      }
+      saveUsers(users);
+      currentUser = newUser;
+      sessionStorage.removeItem('pending_ref');
+      showMessage(`✅ Welcome ${email}! You've joined the Attention Games.`, false);
+      showReferralUI();
+      updateLeaderboard();
+      return true;
+    }
+
+    function showReferralUI() {
+      document.getElementById('referralSection').style.display = 'block';
+      if (currentUser) {
+        const refLink = `${window.location.origin}${window.location.pathname}?ref=${currentUser.referralCode}`;
+        document.getElementById('refLinkSpan').innerText = refLink;
+        document.getElementById('copyRefBtn').onclick = () => {
+          navigator.clipboard.writeText(refLink);
+          showMessage('Referral link copied!', false);
+        };
+      }
+      updateLeaderboard();
+    }
+
+    function showMessage(msg, isError) {
+      const statusDiv = document.getElementById('statusMessage');
+      statusDiv.style.display = 'block';
+      statusDiv.innerText = msg;
+      statusDiv.className = `message ${isError ? 'error' : 'success'}`;
+      setTimeout(() => { statusDiv.style.display = 'none'; }, 5000);
+    }
+
+    function initSession() {
+      const storedEmail = sessionStorage.getItem('reflare_current_email');
+      if (storedEmail) {
+        const users = loadUsers();
+        const user = users.find(u => u.email === storedEmail);
+        if (user) {
+          currentUser = user;
+          showReferralUI();
+          disableJoinForm();
+        }
+      } else {
+        processReferralParam();
+      }
+    }
+
+    function disableJoinForm() {
+      document.getElementById('joinCard').style.opacity = '0.6';
+      document.getElementById('joinBtn').disabled = true;
+      document.getElementById('joinBtn').innerText = 'Already joined ✓';
+      document.getElementById('emailInput').disabled = true;
+      document.getElementById('evmAddressInput').disabled = true;
+      document.getElementById('xHandleInput').disabled = true;
+      document.getElementById('connectXBtn').disabled = true;
+    }
+
+    // Join button handler
+    document.getElementById('joinBtn').addEventListener('click', () => {
+      const email = document.getElementById('emailInput').value.trim();
+      const xHandle = document.getElementById('xHandleInput').value.trim();
+      const evmAddress = document.getElementById('evmAddressInput').value.trim();
+      if (registerUser(email, xHandle, evmAddress, null)) {
+        sessionStorage.setItem('reflare_current_email', email);
+        disableJoinForm();
+      }
+    });
+
+    // X Connect demo: auto-fill X handle and email
+    document.getElementById('connectXBtn').addEventListener('click', () => {
+      const xHandle = prompt("Enter your X (Twitter) username (e.g., @creator):");
+      if (xHandle) {
+        document.getElementById('xHandleInput').value = xHandle.replace('@', '');
+        const email = prompt("Please confirm your email address to join:");
+        if (email && /^[^\s@]+@([^\s@.,]+\.)+[^\s@]{2,}$/.test(email)) {
+          document.getElementById('emailInput').value = email;
+          const evmAddr = prompt("Enter your EVM wallet address (0x...) to be eligible for rewards:", "");
+          if (evmAddr && !/^0x[a-fA-F0-9]{40}$/.test(evmAddr)) {
+            showMessage("Invalid EVM address format, but you can still join.", true);
+          } else if (evmAddr) {
+            document.getElementById('evmAddressInput').value = evmAddr;
+          }
+          document.getElementById('joinBtn').click();
+        } else if (email) {
+          showMessage("Invalid email address.", true);
+        }
+      }
+    });
+
+    document.getElementById('termsLink').addEventListener('click', (e) => {
+      e.preventDefault();
+      alert("Reflare Attention Games — Terms:\n\nRewards distributed on EVM chain after verification. Top 100 referrers share $10,000 equally. Total prize pool $50,000 including bonuses. Full terms at reflare.io/terms (demo).");
+    });
+
+    updateLeaderboard();
+    initSession();
+    if (sessionStorage.getItem('reflare_current_email')) {
+      disableJoinForm();
+    }
+  })();
+</script>
+</body>
+</html>
